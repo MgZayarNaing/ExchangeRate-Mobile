@@ -1,23 +1,24 @@
-import { StatusBar, StyleSheet, Text, View } from 'react-native'
-import React from 'react'
-import AppNavigator from './src/navigation/AppNavigator'
+import React from 'react';
+import { StatusBar, StyleSheet, View } from 'react-native';
+import AppNavigator from './src/navigation/AppNavigator';
 
 const App = () => {
   return (
-    <View>
-
-
-      <StatusBar 
-      barStyle='dark-content'
+    <View style={styles.container}>
+      <StatusBar
+       
+        barStyle="light-content"
       />
 
-
-      {/* main navigation */}
       <AppNavigator />
     </View>
-  )
-}
+  );
+};
 
-const styles = StyleSheet.create({})
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+  },
+});
 
-export default App
+export default App;

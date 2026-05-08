@@ -25,8 +25,8 @@ const AppNavigator = () => {
                 }}
             >
                 {/* <Tab.Screen name="Home" component={HomeScreen} /> */}
-                <Tab.Screen name='Home' component={HomeScreen}  />
-                <Tab.Screen name='Setting' component={SettingScreen}  />
+                <Tab.Screen name='Home' component={HomeScreen}  options={{title: 'Home'}}/>
+                <Tab.Screen name='Setting' component={SettingScreen} options={{title: 'Setting'}} />
             </Tab.Navigator>
         </NavigationContainer>
     )

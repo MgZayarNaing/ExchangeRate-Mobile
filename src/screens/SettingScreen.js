@@ -3,15 +3,23 @@ import React from 'react'
 
 const SettingScreen = () => {
     return (
-        <View>
-            <Text styl={styles.center}>SettingScreen</Text>
+        <View style={styles.container}>
+            <Text style={styles.center}>SettingScreen</Text>
         </View>
     )
 }
 
 const styles = StyleSheet.create({
-    center:{
-        backgroundColor:'#0800ff'
+    container: {
+        flex: 1, 
+        justifyContent: 'center', 
+        alignItems: 'center', 
+        backgroundColor: '#f0f0f0' 
+    },
+    center: {
+        backgroundColor: '#0800ff',
+        color: 'white', 
+        padding: 10
     }
 })
 
